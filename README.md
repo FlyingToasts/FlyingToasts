@@ -35,6 +35,16 @@
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
+### ✦ TOP LANGUAGES
+
+<div align="center">
+  <img src="./assets/languages-plate.svg" width="100%" alt="FlyingToasts Top Languages" />
+</div>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
 ### ✦ LIVE GITHUB TELEMETRY
 
 <table width="100%">
