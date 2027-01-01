@@ -17,7 +17,7 @@
 | Project | Domain | Highlights |
 | :--- | :--- | :--- |
 | ⚡ **[ThaiAutoSwitcher v30.1.0](https://github.com/FlyingToasts/Releases-luanch)** | `Windows .EXE · Win32 · Local LLM` | Smart Thai–English switcher, Selection Action Hub (`F8/F9/F10`), non-focus-stealing Win32 overlay, `10,000/10,000` test cases passed |
-| 🎙️ **KoeStudio & KoeIsland.exe** | `Cloudflare D1 · Hono · Electron · MCP` | 24/7 private AI voice character studio bridged to local VoiceStudio MCP via HMAC-SHA256 + desktop client |
+| 🎙️ **KoeStudio & KoeIsland.exe** | `Cloudflare D1 · Hono · Electron · MCP` | 24/7 private AI voice character studio bridged to local  MCP  |
 | ✨ **High-End Roblox VFX & Cutscenes** | `Roblox Luau · Particles · Beams · Mesh` | Anime-grade multi-phase spell pipelines (*Megumin Explosion*, *Soul Rift*, *Skydrop Impact*) optimized for live gameplay |
 | 🎭 **3D UGC Dynamic Heads & WebGL Portfolio** | `Blender · FACS · Rojo · Three.js` | *Star Eye* & *Violet Prism* Dynamic Heads with Smooth Blink, *Cooking System Kit*, interactive Three.js 3D showcase |
 
