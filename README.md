@@ -28,7 +28,7 @@
 ### ✦ INSTRUMENTS & STACK
 
 <div align="center">
-  <img src="./assets/stack-plate.svg" width="100%" alt="FlyingToasts Tech Stack" />
+  <img src="./assets/stack-plate-v2.svg" width="100%" alt="FlyingToasts Tech Stack" />
 </div>
 
 <div align="center">
